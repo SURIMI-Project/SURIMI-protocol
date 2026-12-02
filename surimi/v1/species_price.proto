@@ -15,7 +15,7 @@ message SpeciesPrice {
   string market_code = 3;
   double price = 4;
   // 3 letter Currency Code as described in ISO 4217 . GBP, EUR, USD
-  string currency = 5;
+  string currency_code = 5;
 }
 
 message SpeciesPriceSummary {

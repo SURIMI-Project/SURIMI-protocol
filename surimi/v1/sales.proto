@@ -26,7 +26,7 @@ message MarketSales {
   // The market_code can be one of the market codes specified in the contract.
   string market_code = 1;
   // The currency of the sales. This can be one of the currencies specified in the contract.
-  string currency = 2;
+  string currency_code = 2;
   // A collection of sales that are made in the specified market, for this time period.
   repeated Sale sales = 3;
 }
