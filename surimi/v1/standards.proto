@@ -13,7 +13,7 @@ message Standards {
   string gear_code = 3;
   string life_stage = 4;
   string market_code = 5;
-  string currency = 6;
+  string currency_code = 6;
   // 3 letter country code (ISO 3166-1 alpha-3)
   string country_code = 7;
   // there is no strict standard for category_code. (for example "Fresh - Whole")
