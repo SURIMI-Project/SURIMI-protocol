@@ -6,5 +6,5 @@ option csharp_namespace = "Grpc.Surimi";
 option java_package = "eu.project.surimi";
 
 message Currency {
-  string code = 1;
+  string currency_code = 1;
 }
