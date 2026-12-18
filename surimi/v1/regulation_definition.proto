@@ -27,6 +27,8 @@ message TargetFishingMortality {
     gt: 0
     lte: 100
   }];
+  // the year this TargetFishingMortality should be applied. If the year is 2025, then this regulation should be applied for the 2025 fishing season.
+  int32 start_year = 5 [(buf.validate.field).int32 = {gt: 0}];
 }
 
 // This message contains all regulation definitions
